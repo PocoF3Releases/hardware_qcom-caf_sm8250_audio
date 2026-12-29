@@ -24,13 +24,13 @@ You would hardly hear a difference without it. The driver would work with a wron
 
 ## Use it
 
-Synkaeon already has a checkout at this path. Switch it to our branch after syncing:
+This is a device repository. The Synkaeon tree already has the unchanged LineageOS version at `hardware/qcom-caf/sm8250/audio`, so ours lies next to it. Run this at the top of your source tree:
 
 ```sh
-cd hardware/qcom-caf/sm8250/audio
-git fetch https://github.com/PocoF3Releases/hardware_qcom-caf_sm8250_audio aosp-17
-git checkout FETCH_HEAD
+git clone -b aosp-17 https://github.com/PocoF3Releases/hardware_qcom-caf_sm8250_audio hardware/qcom-caf/sm8250-xiaomi/audio
 ```
+
+`audio`, `display` and `media` belong together: clone all three. Our common device tree selects them with `QCOM_SOONG_NAMESPACE` in `BoardConfigCommon.mk`.
 
 The listener runs only if the phone sets `vendor.audio.feature.battery_listener.enable=true`. Our common device tree does. Full steps: [organization page](https://github.com/PocoF3Releases).
 

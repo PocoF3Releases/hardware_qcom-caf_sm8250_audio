@@ -76,8 +76,8 @@ cc_library_shared {
     include_dirs: [
         "external/tinyalsa/include",
         "external/tinycompress/include",
-        "hardware/qcom-caf/sm8250/audio/hal",
-        "hardware/qcom-caf/sm8250/audio/hal/audio_extn",
+        "hardware/qcom-caf/sm8250-xiaomi/audio/hal",
+        "hardware/qcom-caf/sm8250-xiaomi/audio/hal/audio_extn",
         "system/media/audio_route/include",
         "system/media/audio_utils/include",
     ],
